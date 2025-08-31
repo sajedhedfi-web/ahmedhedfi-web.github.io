@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ahmed Hedfi | Portfolio</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    body {
+      background: linear-gradient(135deg, #0a0a0a, #1a1a1a);
+      color: white;
+      font-family: 'Inter', sans-serif;
+      overflow-x: hidden;
+    }
+
+    /* Animated background gradient */
+    body::before {
+      content: "";
+      position: fixed;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      background: radial-gradient(circle at 20% 20%, #222 0%, transparent 60%),
+                  radial-gradient(circle at 80% 80%, #333 0%, transparent 60%);
+      animation: moveBg 15s infinite alternate;
+      z-index: -1;
+    }
+
+    @keyframes moveBg {
+      0% { background-position: 0 0, 100% 100%; }
+      100% { background-position: 100% 0, 0 100%; }
+    }
+
+    /* Smooth section transitions */
+    section {
+      transition: all 0.5s ease;
+    }
+
+    /* Hover effects for buttons */
+    .btn {
+      transition: transform 0.2s ease, background 0.3s ease;
+    }
+    .btn:hover {
+      transform: translateY(-3px);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="p-6 flex justify-between items-center fixed w-full top-0 bg-black/40 backdrop-blur-lg z-50">
+    <h1 class="text-xl font-bold text-yellow-400">Ahmed Hedfi</h1>
+    <nav class="space-x-6">
+      <a href="#about" class="hover:text-yellow-400">About</a>
+      <a href="#projects" class="hover:text-yellow-400">Projects</a>
+      <a href="#contact" class="hover:text-yellow-400">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="min-h-screen flex flex-col justify-center items-center text-center px-6" id="hero">
+    <h2 class="text-5xl md:text-6xl font-extrabold mb-4">Hi, I'm <span class="text-yellow-400">Ahmed Hedfi</span></h2>
+    <p class="text-xl text-gray-300 mb-8">Web Designer & Developer | 1 Year Upwork Experience</p>
+    <div class="flex gap-4">
+      <a href="#projects" class="btn px-6 py-3 bg-yellow-500 text-black rounded-full font-semibold hover:bg-yellow-400">View My Work</a>
+      <a href="#contact" class="btn px-6 py-3 border border-yellow-400 rounded-full font-semibold hover:bg-yellow-400 hover:text-black">Contact Me</a>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="py-20 px-6" id="about">
+    <div class="container mx-auto max-w-3xl text-center">
+      <h2 class="text-4xl font-bold mb-6 text-yellow-400">About Me</h2>
+      <p class="text-gray-300 mb-6">
+        I'm a passionate web designer & developer with expertise in HTML, CSS, and JavaScript.
+        With over a year of experience working on <span class="text-yellow-400">Upwork</span>,
+        I’ve helped clients create websites, design thumbnails, and improve their online presence.
+      </p>
+      <h3 class="text-2xl font-semibold mb-4">Skills</h3>
+      <div class="flex flex-wrap justify-center gap-4">
+        <span class="px-4 py-2 bg-gray-800 rounded-full">HTML</span>
+        <span class="px-4 py-2 bg-gray-800 rounded-full">CSS</span>
+        <span class="px-4 py-2 bg-gray-800 rounded-full">JavaScript</span>
+        <span class="px-4 py-2 bg-gray-800 rounded-full">Web Design</span>
+        <span class="px-4 py-2 bg-gray-800 rounded-full">Thumbnail Design</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section class="py-20 px-6 bg-gradient-to-b from-gray-900 to-black" id="projects">
+    <div class="container mx-auto text-center">
+      <h2 class="text-4xl font-bold text-white mb-12">Projects</h2>
+      
+      <div class="grid md:grid-cols-3 gap-8">
+        
+        <!-- Project 1 -->
+        <div class="bg-gray-800 p-6 rounded-2xl shadow-lg hover:scale-105 transform transition">
+          <h3 class="text-2xl font-semibold mb-4 text-yellow-400">Upwork – Web Design</h3>
+          <p class="text-gray-300 mb-6">
+            Built responsive websites for businesses with modern design and SEO optimization.
+          </p>
+          <a href="https://www.upwork.com/freelancers/~01a6e6fadcbdc24c56?p=1957052240167903232" target="_blank"
+             class="btn inline-block px-6 py-3 bg-yellow-500 text-black font-semibold rounded-full hover:bg-yellow-400">
+            View Project
+          </a>
+        </div>
+        
+        <!-- Project 2 -->
+        <div class="bg-gray-800 p-6 rounded-2xl shadow-lg hover:scale-105 transform transition">
+          <h3 class="text-2xl font-semibold mb-4 text-yellow-400">Upwork – Thumbnails</h3>
+          <p class="text-gray-300 mb-6">
+            Designed eye-catching thumbnails and visuals for YouTube creators and brands.
+          </p>
+          <a href="https://www.upwork.com/freelancers/~01a6e6fadcbdc24c56?p=1957607244860690432" target="_blank"
+             class="btn inline-block px-6 py-3 bg-yellow-500 text-black font-semibold rounded-full hover:bg-yellow-400">
+            View Project
+          </a>
+        </div>
+        
+        <!-- Project 3 -->
+        <div class="bg-gray-800 p-6 rounded-2xl shadow-lg hover:scale-105 transform transition">
+          <h3 class="text-2xl font-semibold mb-4 text-yellow-400">BeeHive – 3D Demo</h3>
+          <p class="text-gray-300 mb-6">
+            A creative 3D website with floating bee animation, playful design, and smooth effects.
+          </p>
+          <a href="https://sajedhedfi-web.github.io/beehive-site/#" target="_blank"
+             class="btn inline-block px-6 py-3 bg-yellow-500 text-black font-semibold rounded-full hover:bg-yellow-400">
+            View Project
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="py-20 px-6" id="contact">
+    <div class="container mx-auto text-center max-w-2xl">
+      <h2 class="text-4xl font-bold mb-6 text-yellow-400">Contact Me</h2>
+      <p class="text-gray-300 mb-6">Interested in working together? Let's connect!</p>
+      <a href="mailto:sajedhedfi@gmail.com"
+         class="btn inline-block px-8 py-4 bg-yellow-500 text-black font-semibold rounded-full hover:bg-yellow-400">
+        sajedhedfi@gmail.com
+      </a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="py-6 text-center bg-black/50">
+    <p class="text-gray-400 text-sm">© 2024 Ahmed Hedfi. All Rights Reserved.</p>
+  </footer>
+
+</body>
+</html>
